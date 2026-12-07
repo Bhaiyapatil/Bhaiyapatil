@@ -59,21 +59,21 @@
 | Cybersecurity Notes | Security learning documentation |
 | Python Security Tools | Safe Python projects |
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhaiyapatil&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bhaiyapatil&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaiyapatil&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhaiyapatil&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
-
-## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhaiyapatil&theme=tokyo-night&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=bhaiyapatil&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+
 
 ## 🤝 Connect With Me
 
