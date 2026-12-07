@@ -1,6 +1,6 @@
 
 
-<h1 align="center">👋 Hi, I'm Kuldip Wankhede</h1>
+<h1 align="center">👋 Hi, I'm Bhaiya PATIL </h1>
 
 <h3 align="center">
   🔐 Cybersecurity Enthusiast | Aspiring Ethical Hacker
